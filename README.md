@@ -113,9 +113,3 @@ Experiência em:
 https://www.linkedin.com/in/thibor-martin-ab47081ba/
 
 📍 São Paulo – Brasil
-
-## 📊 GitHub Stats
-
-![Thibor's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThiborMartin&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ThiborMartin&layout=compact&theme=tokyonight)
